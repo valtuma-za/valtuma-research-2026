@@ -1,0 +1,12 @@
+study_id,cohort,metric,level,n_applicable,n_rows,D,P,U,M,X,D_pct,DP_pct,U_pct,M_pct,denominator_rule,evidence_join,note
+ZA-3,catalogue_brand_audit,age_residency,subcriterion,32,32,6,23,3,0,0,18.75,90.62,9.38,0.0,"all applicable; X excluded, U and M retained separately",candidate_id + subcriterion in source matrix (member rows),
+ZA-3,catalogue_brand_audit,income_employment,subcriterion,32,32,8,23,1,0,0,25.0,96.88,3.12,0.0,"all applicable; X excluded, U and M retained separately",candidate_id + subcriterion in source matrix (member rows),
+ZA-3,catalogue_brand_audit,bank_account,subcriterion,32,32,26,6,0,0,0,81.25,100.0,0.0,0.0,"all applicable; X excluded, U and M retained separately",candidate_id + subcriterion in source matrix (member rows),
+ZA-3,catalogue_brand_audit,documents,subcriterion,32,32,26,6,0,0,0,81.25,100.0,0.0,0.0,"all applicable; X excluded, U and M retained separately",candidate_id + subcriterion in source matrix (member rows),
+ZA-3,catalogue_brand_audit,credit_affordability_check,subcriterion,32,32,23,9,0,0,0,71.88,100.0,0.0,0.0,"all applicable; X excluded, U and M retained separately",candidate_id + subcriterion in source matrix (member rows),
+ZA-3,catalogue_brand_audit,conditional_approval,subcriterion,32,32,25,6,1,0,0,78.12,96.88,3.12,0.0,"all applicable; X excluded, U and M retained separately",candidate_id + subcriterion in source matrix (member rows),
+ZA-3,proposed_direct_product,age_residency,subcriterion,24,24,6,17,1,0,0,25.0,95.83,4.17,0.0,"all applicable; X excluded, U and M retained separately",candidate_id + subcriterion in source matrix (member rows),
+ZA-3,proposed_direct_product,income_employment,subcriterion,24,24,7,16,1,0,0,29.17,95.83,4.17,0.0,"all applicable; X excluded, U and M retained separately",candidate_id + subcriterion in source matrix (member rows),
+ZA-3,proposed_direct_product,bank_account,subcriterion,24,24,22,2,0,0,0,91.67,100.0,0.0,0.0,"all applicable; X excluded, U and M retained separately",candidate_id + subcriterion in source matrix (member rows),
+ZA-3,proposed_direct_product,documents,subcriterion,24,24,22,2,0,0,0,91.67,100.0,0.0,0.0,"all applicable; X excluded, U and M retained separately",candidate_id + subcriterion in source matrix (member rows),
+ZA-3,proposed_direct_product,credit_affordability_check,subcriterion,24,24,18,6,0,0,0,75.0,100.0,0.0,0.0,"all applicable; X excluded, U and M retained separately",candidate_id + subcriterion in source matrix (member rows),
