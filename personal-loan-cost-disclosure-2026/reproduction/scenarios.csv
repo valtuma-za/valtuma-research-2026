@@ -1,0 +1,3 @@
+market,candidate_id,scenario_id,principal,term,unit,customer,status,total,cost,effective_cost_pct,calculator_source_ids,publication_rule
+ZA,ZA-24,S3,10000,12,months,new,illustrative_total_verified_monthly_arithmetic,14041.44,4041.44,40.41,ZA-24-B4-S3-main-jpg;ZA-24-B4-S3-detail-jpg;ZA-24-B4-S3-detail-txt,"Stand-alone illustration only; conditional offer, not APR/CAT; no rank"
+ZA,ZA-24,S4,30000,24,months,new,illustrative_total_verified_monthly_arithmetic,43116.96,13116.96,43.72,ZA-24-B4-S4-main-jpg;ZA-24-B4-S4-detail-jpg;ZA-24-B4-S4-detail-txt,"Stand-alone illustration only; conditional offer, not APR/CAT; no rank"

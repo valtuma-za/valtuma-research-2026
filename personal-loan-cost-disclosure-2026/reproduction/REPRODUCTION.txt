@@ -1,0 +1,10 @@
+Valtuma — personal loan cost disclosure study (South Africa, 24 December 2026 snapshot)
+
+Reproduce the published coverage and scenario checks:
+
+1. Unzip this package into one folder.
+2. Ensure these files are present: reproduce.py, data.csv, matrix.csv, metrics.csv, scenarios.csv, scenario-status.csv, sources.csv.
+3. Run: python3 reproduce.py
+4. Requires Python 3; uses only the standard library.
+
+The script reports coverage for catalogue_brand_audit and selected_secondary_cohort, and checks cost and percentage calculations for the two Nedbank examples. Evidence classifications in the CSV files remain editorial judgements.
