@@ -1,0 +1,218 @@
+source_id,market,brand,url,accessed_utc,http_status,final_url
+ZA-03-0,ZA,Atlas Finance,https://atlasfinance.co.za/our-loan-products/,2026-12-24T10:40:38.144998+00:00,200,https://atlasfinance.co.za/our-loan-products/
+ZA-04-0,ZA,Barko Financial Services,https://barko.co.za/Home/Loans,2026-12-24T10:40:38.145460+00:00,200,https://barko.co.za/Home/Loans
+ZA-11-0,ZA,CrediFlow,https://crediflow.co.za/faq/,2026-12-24T10:40:38.163365+00:00,200,https://crediflow.co.za/faq/
+ZA-11-1,ZA,CrediFlow,https://crediflow.co.za/terms-and-conditions/,2026-12-24T10:40:38.163534+00:00,200,https://crediflow.co.za/terms-and-conditions/
+ZA-12-0,ZA,CreditBar,https://creditbar.co.za/faq,2026-12-24T10:40:38.167248+00:00,200,https://creditbar.co.za/faq
+ZA-32-0,ZA,Unifi,https://unifi.credit/za/,2026-12-24T10:40:43.280503+00:00,200,https://unifi.credit/za/
+ZA_NCR_CCMR_Q2,ZA,official statistics / methodology,https://www.ncr.org.za/documents/CCMR/2026/CCMR%20REPORT%202026Q2.pdf,2026-12-24T10:39:26.819431+00:00,200,https://www.ncr.org.za/documents/CCMR/2026/CCMR%20REPORT%202026Q2.pdf
+ZA-05-ADD-2,ZA,Boodle Loans,https://www.boodle.co.za/,2026-12-24T10:59:59.582588+00:00,200,https://www.boodle.co.za/
+ZA-26-ADD-1,ZA,PrimeLoans,https://primeloans.co.za/,2026-12-24T11:00:20.172122+00:00,200,https://primeloans.co.za/
+ZA-29-ADD-0,ZA,Sunshine Loans,https://sunshineloans.co.za/,2026-12-24T11:00:21.365545+00:00,200,https://sunshineloans.co.za/
+ZA-22-B6-S2-jpg,ZA,Lime24 Loans,https://lime24.co.za/,2026-12-24T15:51:23.429863+00:00,Not exposed (rendered browser evidence),https://lime24.co.za/
+ZA-22-B6-S2-txt,ZA,Lime24 Loans,https://lime24.co.za/,2026-12-24T15:51:23.329868+00:00,Not exposed (rendered browser evidence),https://lime24.co.za/
+ZA-22-B6-S1-detail-txt,ZA,Lime24 Loans,https://lime24.co.za/,2026-12-24T15:51:17.302134+00:00,Not exposed (rendered browser evidence),https://lime24.co.za/
+ZA-22-B6-S1-detail-jpg,ZA,Lime24 Loans,https://lime24.co.za/,2026-12-24T15:51:17.546124+00:00,Not exposed (rendered browser evidence),https://lime24.co.za/
+ZA-34-B6-S1-recheck-jpg,ZA,Wonga,https://www.wonga.co.za/,2026-12-24T15:51:56.632390+00:00,Not exposed (rendered browser evidence),https://www.wonga.co.za/
+ZA-34-B6-clamped-txt,ZA,Wonga,https://www.wonga.co.za/,2026-12-24T15:52:05.939977+00:00,Not exposed (rendered browser evidence),https://www.wonga.co.za/
+ZA-34-B6-S1-recheck-txt,ZA,Wonga,https://www.wonga.co.za/,2026-12-24T15:51:56.528394+00:00,Not exposed (rendered browser evidence),https://www.wonga.co.za/
+ZA-34-B6-S1-txt,ZA,Wonga,https://www.wonga.co.za/,2026-12-24T15:51:48.068770+00:00,Not exposed (rendered browser evidence),https://www.wonga.co.za/
+ZA-34-B6-S1-jpg,ZA,Wonga,https://www.wonga.co.za/,2026-12-24T15:51:48.180766+00:00,Not exposed (rendered browser evidence),https://www.wonga.co.za/
+ZA-14-W6-0,ZA,FASTA Loans,https://www.fasta.co.za/,2026-12-24T11:57:18.694Z,Not exposed (search-rendered extract),
+ZA-14-W6-1,ZA,FASTA Loans,https://www.fasta.co.za/faqs/,2026-12-24T11:57:18.695Z,Not exposed (search-rendered extract),
+ZA-14-B7-S1-run1-tooltip,ZA,FASTA Loans,https://www.fasta.co.za/,2026-12-24T16:15:13+00:00,Not exposed (browser screenshot),https://www.fasta.co.za/
+ZA-14-B7-S1-run2,ZA,FASTA Loans,https://www.fasta.co.za/,2026-12-24T16:25:51+00:00,Not exposed (browser screenshot),https://www.fasta.co.za/
+ZA-14-B7-S2-run1-tooltip,ZA,FASTA Loans,https://www.fasta.co.za/,2026-12-24T16:15:13+00:00,Not exposed (browser screenshot),https://www.fasta.co.za/
+ZA-14-B7-S2-run2,ZA,FASTA Loans,https://www.fasta.co.za/,2026-12-24T16:27:20+00:00,Not exposed (browser screenshot),https://www.fasta.co.za/
+ZA-14-B7-bounds-6months-max,ZA,FASTA Loans,https://www.fasta.co.za/,2026-12-24T16:15:28+00:00,Not exposed (browser screenshot),https://www.fasta.co.za/
+ZA-14-B7-homepage-default,ZA,FASTA Loans,https://www.fasta.co.za/,2026-12-24T16:12:00+00:00,Not exposed (browser screenshot),https://www.fasta.co.za/
+ZA-14-B7-splash,ZA,FASTA Loans,https://www.fasta.co.za/,2026-12-24T16:12:00+00:00,Not exposed (browser screenshot),https://www.fasta.co.za/
+ZA-14-P7Z-10,ZA,FASTA Loans,https://api.fasta.co.za/wp/bySlug/products-3/false,2026-12-24T16:14:25+00:00,200,https://api.fasta.co.za/wp/bySlug/products-3/false
+ZA-14-P7Z-11,ZA,FASTA Loans,https://api.fasta.co.za/wp/bySlug/quick-loans/false,2026-12-24T16:14:26+00:00,200,https://api.fasta.co.za/wp/bySlug/quick-loans/false
+ZA-14-P7Z-12,ZA,FASTA Loans,https://api.fasta.co.za/wp/bySlug/cpi-policy/false,2026-12-24T16:14:27+00:00,200,https://api.fasta.co.za/wp/bySlug/cpi-policy/false
+ZA-14-P7Z-13,ZA,FASTA Loans,https://www.fasta.co.za/assets/documentation/Aspis-1Life-CPI-Policy-20260130.pdf,2026-12-24T16:14:53+00:00,200,https://www.fasta.co.za/assets/documentation/Aspis-1Life-CPI-Policy-20260130.pdf
+ZA-14-P7Z-5,ZA,FASTA Loans,https://www.fasta.co.za/scripts/fcf918b6.scripts.js,2026-12-24T16:12:37+00:00,200,https://www.fasta.co.za/scripts/fcf918b6.scripts.js
+ZA-14-P7Z-9,ZA,FASTA Loans,https://api.fasta.co.za/wp/bySlug/faqs/false,2026-12-24T16:14:23+00:00,200,https://api.fasta.co.za/wp/bySlug/faqs/false
+ZA-14-REG7-1,ZA,FASTA Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:29+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-22-B7-S1-run1-tooltip,ZA,Lime24 Loans,https://lime24.co.za/,2026-12-24T16:16:22+00:00,Not exposed (browser screenshot),https://lime24.co.za/
+ZA-22-B7-S2-run1-tooltip,ZA,Lime24 Loans,https://lime24.co.za/,2026-12-24T16:16:22+00:00,Not exposed (browser screenshot),https://lime24.co.za/
+ZA-22-REG7-1,ZA,Lime24 Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:47+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-34-B7-S1-run1,ZA,Wonga,https://www.wonga.co.za/,2026-12-24T16:17:21+00:00,Not exposed (browser screenshot),https://www.wonga.co.za/
+ZA-34-B7-S1-run2-breakdown,ZA,Wonga,https://www.wonga.co.za/,2026-12-24T16:17:36+00:00,Not exposed (browser screenshot),https://www.wonga.co.za/
+ZA-34-B7-S2-clamped42,ZA,Wonga,https://www.wonga.co.za/,2026-12-24T16:17:21+00:00,Not exposed (browser screenshot),https://www.wonga.co.za/
+ZA-34-B7-homepage-default,ZA,Wonga,https://www.wonga.co.za/,2026-12-24T16:17:21+00:00,Not exposed (browser screenshot),https://www.wonga.co.za/
+ZA-34-P7Z-9,ZA,Wonga,https://www.wonga.co.za/assets/CreditLifePlus-BpFPKmQx.js,2026-12-24T16:26:03+00:00,200,https://www.wonga.co.za/assets/CreditLifePlus-BpFPKmQx.js
+ZA-34-W7Z-2,ZA,Wonga,https://www.wonga.co.za/how-it-works,2026-12-24T16:17:01+00:00,Not exposed (webFetch),https://www.wonga.co.za/how-it-works
+ZA-34-W7Z-6,ZA,Wonga,https://www.wonga.co.za/blog/what-is-credit-insurance,2026-12-24T16:25:32+00:00,Not exposed (webFetch),https://www.wonga.co.za/blog/what-is-credit-insurance
+ZA-34-W7Z-9,ZA,Wonga,https://www.wonga.co.za/,2026-12-24T16:25:34+00:00,Not exposed (webFetch),https://www.wonga.co.za/
+ZA-03-P7Z2-6,ZA,Atlas Finance,https://atlasfinance.co.za/the-repo-rate-went-up-again-here-is-what-it-means-for-your-pocket/,2026-12-24T16:32:05+00:00,200,https://atlasfinance.co.za/the-repo-rate-went-up-again-here-is-what-it-means-for-your-pocket/
+ZA-03-P7Z2-7,ZA,Atlas Finance,https://atlasfinance.co.za/what-is-a-loan-initiation-fee-and-why-does-it-show-up-on-your-loan/,2026-12-24T16:32:06+00:00,200,https://atlasfinance.co.za/what-is-a-loan-initiation-fee-and-why-does-it-show-up-on-your-loan/
+ZA-03-P7Z2-15,ZA,Atlas Finance,https://atlasfinance.co.za/apply-loan/,2026-12-24T16:32:20+00:00,200,https://atlasfinance.co.za/apply-loan/
+ZA-03-P7Z2-27,ZA,Atlas Finance,https://atlasfinance.co.za/how-to-find-and-calculate-an-affordable-short-term-personal-loan-in-south-africa/,2026-12-24T16:32:37+00:00,200,https://atlasfinance.co.za/how-to-find-and-calculate-an-affordable-short-term-personal-loan-in-south-africa/
+ZA-04-P7Z2-2,ZA,Barko Financial Services,https://barko.co.za/Home/Loans,2026-12-24T16:31:59+00:00,200,https://barko.co.za/Home/Loans
+ZA-04-P7Z2-14,ZA,Barko Financial Services,https://barko.co.za/Home/InsightsDetail/understanding-loan-terms,2026-12-24T16:32:11+00:00,200,https://barko.co.za/Home/InsightsDetail/understanding-loan-terms
+ZA-04-P7Z2-15,ZA,Barko Financial Services,https://barko.co.za/Home/InsightsDetail/loan-fees,2026-12-24T16:32:12+00:00,200,https://barko.co.za/Home/InsightsDetail/loan-fees
+ZA-04-P7Z2-17,ZA,Barko Financial Services,https://barko.co.za/Home/InsightsDetail/understanding-interest-rates,2026-12-24T16:32:14+00:00,200,https://barko.co.za/Home/InsightsDetail/understanding-interest-rates
+ZA-04-P7Z2-23,ZA,Barko Financial Services,https://barko.co.za/Home/InsightsDetail/loan-affordability,2026-12-24T16:32:18+00:00,200,https://barko.co.za/Home/InsightsDetail/loan-affordability
+ZA-05-P7Z2-1,ZA,Boodle Loans,https://www.boodle.co.za/,2026-12-24T16:31:58+00:00,200,https://www.boodle.co.za/
+ZA-05-P7Z2-3,ZA,Boodle Loans,https://www.boodle.co.za/support,2026-12-24T16:32:02+00:00,200,https://www.boodle.co.za/support/
+ZA-09-P7Z2-2,ZA,CashGist Loans,https://cashgist.co.za/documents/terms_and_conditions_cashgist.pdf,2026-12-24T16:31:59+00:00,200,https://cashgist.co.za/documents/terms_and_conditions_cashgist.pdf
+ZA-11-P7Z2-1,ZA,CrediFlow,https://crediflow.co.za/,2026-12-24T16:31:58+00:00,200,https://crediflow.co.za/
+ZA-11-P7Z2-2,ZA,CrediFlow,https://crediflow.co.za/faq/,2026-12-24T16:31:59+00:00,200,https://crediflow.co.za/faq/
+ZA-11-P7Z2-3,ZA,CrediFlow,https://crediflow.co.za/terms-and-conditions/,2026-12-24T16:32:01+00:00,200,https://crediflow.co.za/terms-and-conditions/
+ZA-11-P7Z2-5,ZA,CrediFlow,https://crediflow.co.za/about-us/,2026-12-24T16:32:03+00:00,200,https://crediflow.co.za/about-us/
+ZA-12-P7Z2-1,ZA,CreditBar,https://creditbar.co.za/,2026-12-24T16:31:58+00:00,200,https://creditbar.co.za/
+ZA-12-P7Z2-8,ZA,CreditBar,https://creditbar.co.za/online-loan-application,2026-12-24T16:32:06+00:00,200,https://creditbar.co.za/online-loan-application
+ZA-13-P7Z2-1,ZA,CrediWise,https://crediwise.co.za/,2026-12-24T16:31:58+00:00,200,https://crediwise.co.za/
+ZA-13-P7Z2-2,ZA,CrediWise,https://crediwise.co.za/faq/,2026-12-24T16:31:59+00:00,200,https://crediwise.co.za/faq/
+ZA-13-P7Z2-3,ZA,CrediWise,https://crediwise.co.za/terms-and-conditions/,2026-12-24T16:32:00+00:00,200,https://crediwise.co.za/terms-and-conditions/
+ZA-20-P7Z2-1,ZA,LendPlus,https://lendplus.co.za/,2026-12-24T16:32:06+00:00,200,https://lendplus.co.za/
+ZA-20-P7Z2-3,ZA,LendPlus,https://lendplus.co.za/terms-and-conditions/,2026-12-24T16:32:08+00:00,200,https://lendplus.co.za/terms-and-conditions/
+ZA-20-P7Z2-8,ZA,LendPlus,https://lendplus.co.za/cash-loan/,2026-12-24T16:32:12+00:00,200,https://lendplus.co.za/cash-loan/
+ZA-20-P7Z2-9,ZA,LendPlus,https://lendplus.co.za/quick-loans/,2026-12-24T16:32:13+00:00,200,https://lendplus.co.za/quick-loans/
+ZA-20-P7Z2-10,ZA,LendPlus,https://lendplus.co.za/short-term-loan/,2026-12-24T16:32:14+00:00,200,https://lendplus.co.za/short-term-loan/
+ZA-20-P7Z2-11,ZA,LendPlus,https://lendplus.co.za/urgent-cash-loans/,2026-12-24T16:32:15+00:00,200,https://lendplus.co.za/urgent-cash-loans/
+ZA-26-P7Z2-2,ZA,PrimeLoans,https://primeloans.co.za/faq/,2026-12-24T16:32:16+00:00,200,https://primeloans.co.za/faq/
+ZA-26-P7Z2-3,ZA,PrimeLoans,https://primeloans.co.za/terms-of-use/,2026-12-24T16:32:18+00:00,200,https://primeloans.co.za/terms-of-use/
+ZA-29-P7Z2-1,ZA,Sunshine Loans,https://sunshineloans.co.za/,2026-12-24T16:32:24+00:00,200,https://sunshineloans.co.za/
+ZA-29-P7Z2-4,ZA,Sunshine Loans,https://sunshineloans.co.za/faq/,2026-12-24T16:32:28+00:00,200,https://sunshineloans.co.za/faq/
+ZA-32-P7Z2-1,ZA,Unifi,https://unifi.credit/za/,2026-12-24T16:32:27+00:00,200,https://unifi.credit/za/
+ZA-03-REG7-1,ZA,Atlas Finance,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:06+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-03-REG7-2,ZA,Atlas Finance,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:06+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-03-REG7-3,ZA,Atlas Finance,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:06+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-03-REG7-4,ZA,Atlas Finance,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:07+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-03-REG7-5,ZA,Atlas Finance,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:07+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-03-REG7-6,ZA,Atlas Finance,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:07+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-03-REG7-7,ZA,Atlas Finance,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:07+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-03-REG7-8,ZA,Atlas Finance,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:08+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-04-REG7-1,ZA,Barko Financial Services,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:08+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-04-REG7-2,ZA,Barko Financial Services,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:08+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-04-REG7-3,ZA,Barko Financial Services,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:08+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-04-REG7-4,ZA,Barko Financial Services,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:09+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-04-REG7-5,ZA,Barko Financial Services,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:09+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-04-REG7-6,ZA,Barko Financial Services,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:09+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-04-REG7-7,ZA,Barko Financial Services,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:09+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-04-REG7-8,ZA,Barko Financial Services,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:10+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-05-REG7-1,ZA,Boodle Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:10+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-05-REG7-2,ZA,Boodle Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:10+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-05-REG7-3,ZA,Boodle Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:10+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-05-REG7-4,ZA,Boodle Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:10+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-05-REG7-5,ZA,Boodle Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:11+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-05-REG7-6,ZA,Boodle Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:11+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-05-REG7-7,ZA,Boodle Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:11+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-05-REG7-8,ZA,Boodle Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:11+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-09-REG7-1,ZA,CashGist Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:19+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-09-REG7-2,ZA,CashGist Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:19+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-09-REG7-3,ZA,CashGist Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:19+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-09-REG7-4,ZA,CashGist Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:20+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-09-REG7-5,ZA,CashGist Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:20+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-09-REG7-6,ZA,CashGist Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:20+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-09-REG7-7,ZA,CashGist Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:20+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-09-REG7-8,ZA,CashGist Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:20+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-11-REG7-1,ZA,CrediFlow,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:23+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-11-REG7-2,ZA,CrediFlow,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:23+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-11-REG7-3,ZA,CrediFlow,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:23+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-11-REG7-4,ZA,CrediFlow,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:23+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-11-REG7-5,ZA,CrediFlow,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:23+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-11-REG7-6,ZA,CrediFlow,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:24+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-11-REG7-7,ZA,CrediFlow,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:24+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-11-REG7-8,ZA,CrediFlow,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:24+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-12-REG7-1,ZA,CreditBar,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:24+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-12-REG7-10,ZA,CreditBar,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:26+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-12-REG7-11,ZA,CreditBar,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:27+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-12-REG7-12,ZA,CreditBar,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:27+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-12-REG7-2,ZA,CreditBar,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:25+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-12-REG7-3,ZA,CreditBar,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:25+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-12-REG7-4,ZA,CreditBar,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:25+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-12-REG7-5,ZA,CreditBar,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:25+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-12-REG7-6,ZA,CreditBar,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:26+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-12-REG7-7,ZA,CreditBar,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:26+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-12-REG7-8,ZA,CreditBar,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:26+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-12-REG7-9,ZA,CreditBar,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:26+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-13-REG7-1,ZA,CrediWise,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:27+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-13-REG7-2,ZA,CrediWise,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:27+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-13-REG7-3,ZA,CrediWise,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:28+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-13-REG7-4,ZA,CrediWise,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:28+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-13-REG7-5,ZA,CrediWise,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:29+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-13-REG7-6,ZA,CrediWise,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:29+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-13-REG7-7,ZA,CrediWise,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:29+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-13-REG7-8,ZA,CrediWise,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:29+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-14-REG7-2,ZA,FASTA Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:29+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-14-REG7-3,ZA,FASTA Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:30+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-14-REG7-4,ZA,FASTA Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:30+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-14-REG7-5,ZA,FASTA Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:30+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-14-REG7-6,ZA,FASTA Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:30+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-14-REG7-7,ZA,FASTA Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:31+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-14-REG7-8,ZA,FASTA Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:31+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-20-REG7-1,ZA,LendPlus,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:41+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-20-REG7-10,ZA,LendPlus,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:43+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-20-REG7-11,ZA,LendPlus,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:44+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-20-REG7-12,ZA,LendPlus,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:44+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-20-REG7-2,ZA,LendPlus,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:41+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-20-REG7-3,ZA,LendPlus,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:42+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-20-REG7-4,ZA,LendPlus,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:42+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-20-REG7-5,ZA,LendPlus,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:42+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-20-REG7-6,ZA,LendPlus,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:43+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-20-REG7-7,ZA,LendPlus,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:43+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-20-REG7-8,ZA,LendPlus,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:43+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-20-REG7-9,ZA,LendPlus,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:43+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-22-REG7-10,ZA,Lime24 Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:49+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-22-REG7-11,ZA,Lime24 Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:49+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-22-REG7-12,ZA,Lime24 Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:50+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-22-REG7-2,ZA,Lime24 Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:47+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-22-REG7-3,ZA,Lime24 Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:48+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-22-REG7-4,ZA,Lime24 Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:48+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-22-REG7-5,ZA,Lime24 Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:48+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-22-REG7-6,ZA,Lime24 Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:48+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-22-REG7-7,ZA,Lime24 Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:48+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-22-REG7-8,ZA,Lime24 Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:49+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-22-REG7-9,ZA,Lime24 Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:49+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-26-REG7-1,ZA,PrimeLoans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:55+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-26-REG7-10,ZA,PrimeLoans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:56+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-26-REG7-11,ZA,PrimeLoans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:57+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-26-REG7-12,ZA,PrimeLoans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:57+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-26-REG7-2,ZA,PrimeLoans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:55+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-26-REG7-3,ZA,PrimeLoans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:55+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-26-REG7-4,ZA,PrimeLoans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:55+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-26-REG7-5,ZA,PrimeLoans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:56+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-26-REG7-6,ZA,PrimeLoans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:56+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-26-REG7-7,ZA,PrimeLoans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:56+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-26-REG7-8,ZA,PrimeLoans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:56+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-26-REG7-9,ZA,PrimeLoans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:17:56+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-29-REG7-1,ZA,Sunshine Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:18:01+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-29-REG7-10,ZA,Sunshine Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:18:03+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-29-REG7-11,ZA,Sunshine Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:18:03+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-29-REG7-12,ZA,Sunshine Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:18:03+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-29-REG7-2,ZA,Sunshine Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:18:01+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-29-REG7-3,ZA,Sunshine Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:18:01+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-29-REG7-4,ZA,Sunshine Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:18:02+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-29-REG7-5,ZA,Sunshine Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:18:02+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-29-REG7-6,ZA,Sunshine Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:18:02+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-29-REG7-7,ZA,Sunshine Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:18:02+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-29-REG7-8,ZA,Sunshine Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:18:03+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-29-REG7-9,ZA,Sunshine Loans,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:18:03+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-32-REG7-1,ZA,Unifi,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:18:08+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-32-REG7-2,ZA,Unifi,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:18:08+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-32-REG7-3,ZA,Unifi,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:18:08+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-32-REG7-4,ZA,Unifi,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:18:08+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-32-REG7-5,ZA,Unifi,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:18:09+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-32-REG7-6,ZA,Unifi,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:18:09+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-32-REG7-7,ZA,Unifi,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:18:09+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-32-REG7-8,ZA,Unifi,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:18:09+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-34-REG7-1,ZA,Wonga,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:18:09+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-34-REG7-2,ZA,Wonga,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:18:10+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-34-REG7-3,ZA,Wonga,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:18:10+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-34-REG7-4,ZA,Wonga,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:18:10+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-34-REG7-5,ZA,Wonga,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:18:10+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-34-REG7-6,ZA,Wonga,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:18:10+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-34-REG7-7,ZA,Wonga,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:18:11+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-34-REG7-8,ZA,Wonga,https://www.ncr.org.za/register_of_registrants/ajax/search.php,2026-12-24T16:18:11+00:00,200,https://www.ncr.org.za/register_of_registrants/ajax/search.php
+ZA-04-B7-S1,ZA,Barko Financial Services,https://barko.co.za/Home/Loans,2026-12-24T17:00:12+00:00,Not exposed (browser),https://barko.co.za/Home/Loans
+ZA-05-B7-S1-fees-tooltip,ZA,Boodle Loans,https://www.boodle.co.za/ (iframe www3.boodle.co.za/?view=iframe),2026-12-24T17:03:24+00:00,Not exposed (browser),https://www.boodle.co.za/ (iframe www3.boodle.co.za/?view=iframe)
+ZA-05-B7-S2,ZA,Boodle Loans,https://www.boodle.co.za/ (iframe www3.boodle.co.za/?view=iframe),2026-12-24T17:03:24+00:00,Not exposed (browser),https://www.boodle.co.za/ (iframe www3.boodle.co.za/?view=iframe)
+ZA-29-B7-S1,ZA,Sunshine Loans,https://sunshineloans.co.za/,2026-12-24T17:14:20+00:00,Not exposed (browser),https://sunshineloans.co.za/
+ZA-09-F10-003,ZA,CashGist Loans,https://cashgist.co.za/help-center,2026-12-24T18:32:52.750813+00:00,200,https://cashgist.co.za/help-center
+ZA-12-F10-015,ZA,CreditBar,https://creditbar.co.za/faq,2026-12-24T18:32:57.676249+00:00,200,https://creditbar.co.za/faq
+ZA-13-F10-020,ZA,CrediWise,https://crediwise.co.za/,2026-12-24T18:32:57.915661+00:00,200,https://crediwise.co.za/
+ZA-26-F10-025,ZA,PrimeLoans,https://primeloans.co.za/,2026-12-24T18:33:00.901203+00:00,200,https://primeloans.co.za/
+ZA-PUB-01,ZA,Official authority,https://www.thedtic.gov.za/wp-content/uploads/National_Credit_Act34of2005.pdf,2026-12-24T19:00:28.976311+00:00,200,https://www.thedtic.gov.za/wp-content/uploads/National_Credit_Act34of2005.pdf
