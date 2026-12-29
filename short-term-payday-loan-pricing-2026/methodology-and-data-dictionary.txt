@@ -1,0 +1,93 @@
+Return to the study
+Sample and unit
+14 candidates with an observed short duration or a short-term market label. The NCR series uses its own regulatory definition. The 14 brands cannot be used to estimate national lending volume.
+Each row in the brand dataset pairs a catalogue brand with a product candidate. The same operator may appear under several names. The results describe the sample only.
+Evidence codes
+Code |
+Rule |
+Checks |
+D |
+All required details established |
+43 |
+P |
+Some details established |
+37 |
+U |
+Insufficient, conflicting or inaccessible evidence |
+32 |
+M |
+Absence established under the specified test |
+0 |
+X |
+Inapplicable and excluded |
+0 |
+Tests for complete disclosure
+Field |
+Required information |
+amount_and_term_bounds |
+Both bounds for amount and duration |
+interest_rate_basis |
+Rate and period/type |
+opening_fee |
+Amount/rule or explicit nonapplicability |
+ongoing_other_fees |
+Recurring/other costs specified |
+insurance_requirement_cost |
+Applicability and cost, or documented inapplicability |
+new_repeat_distinction |
+First/repeat terms distinguished where relevant. |
+numeric_example_or_calculator |
+Numeric example or functioning calculator |
+total_or_schedule |
+Full total or schedule |
+Methods and calculations
+The denominator includes unresolved cases. X is excluded. We calculate percentage-point gaps before rounding. These counts do not measure legal compliance or produce a weighted ranking.
+N = D + P + U + M
+D_pct = 100 × D / N
+DP_pct = 100 × (D + P) / N
+U_pct = 100 × U / N
+M_pct = 100 × M / N
+We divide the NCR values in thousands of rand by 1,000,000 to obtain billions. Quarterly growth equals 100 × (current / previous − 1). The R1,000 and R3,000 calculator inputs used the nearest specified settings recorded in the file. Displayed totals were not reconciled to all charges.
+Data dictionary
+The CSV files use UTF-8 and commas. Blank cells do not mean zero. Join the files on candidate_id. Split source_ids at semicolons and match each value to source_id in the register.
+Brand and product. brand is the catalogue name. product identifies the offer reviewed. listed_on_valtuma records catalogue membership. product_cohort indicates inclusion in the narrower sample. registry_match_status records the outcome of an identity check. A match does not establish approval of an offer.
+Matrix and metrics. category groups related tests. subcriterion identifies one test and status gives its evidence code. cohort selects a comparison group. metric identifies the test or group being counted. n_rows includes every observation and n_applicable excludes X.
+Sources. url is the requested address. final_url records the destination after redirects. accessed_utc is the observation time in UTC. http_status records the server response when available.
+Displayed calculator amounts
+Displayed calculator amounts (CSV)
+Fields — candidate_id, scenario_id, customer, requested_input_zar, displayed_total_zar, calc_date, source_ids, status, note, publication_rule, input_term_description
+Brand dataset
+Brand dataset (CSV)
+Disclosure fields in data.csv
+Public dataset 1.0 uses disclosure matrix v10, dated 24 December 2026.
+For each field below, remove _status to find the corresponding subcriterion in matrix.csv. Match the same candidate_id and read status. D means complete, P partial, U unresolved, M documented missing in the material examined and X not applicable.
+Other fields in data.csv — snapshot_date · candidate_id · brand · listed_on_valtuma · product · registry_match_status · registry_source_ids · product_source_ids · product_cohort · short_scope · license
+registry_match_status records the outcome of a registry search. It does not use the disclosure codes.
+Column | Criterion |
+amount_and_term_bounds_status | Both bounds for amount and duration |
+interest_rate_basis_status | Rate and period/type |
+opening_fee_status | Amount/rule or explicit nonapplicability |
+ongoing_other_fees_status | Recurring/other costs specified |
+insurance_requirement_cost_status | Applicability and cost, or documented inapplicability |
+new_repeat_distinction_status | First/repeat terms distinguished where relevant. |
+numeric_example_or_calculator_status | Numeric example or functioning calculator |
+total_or_schedule_status | Full total or schedule |
+Criterion matrix
+Criterion matrix (CSV)
+Fields — candidate_id, market, category, subcriterion, status, source_ids
+Aggregate results
+Aggregate results (CSV)
+Fields — study_id, cohort, metric, level, n_applicable, n_rows, D, P, U, M, X, D_pct, DP_pct, U_pct, M_pct, denominator_rule, evidence_join, note
+NCR quarterly series
+NCR quarterly series (CSV)
+Fields — quarter, short_term_granted_ZAR_thousands, applications_received_thousands, applications_rejected_thousands, rejection_rate_percent, source_id, locator, accessed_utc
+Official indicators
+Official indicators (CSV)
+Fields — study_ids, indicator, value, unit, period, source_id, source_url, accessed_utc, locator, notes
+Source register
+Source register (CSV)
+Fields — source_id, market, brand, url, accessed_utc, http_status, final_url
+Reproduce the results
+Download reproducibility package (ZIP)
+Extract the ZIP and open a terminal in the folder. Run python3 reproduce.py or py -3 reproduce.py with the Windows Python launcher. Compare the output with expected-output.txt. The script checks disclosure counts against the matrix. It does not repeat the underlying research or validate external statistics.
+Primary sources and evidence register · Return to the study
