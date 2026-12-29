@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="769.913437pt" height="469.551152pt" viewBox="0 0 769.913437 469.551152" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-25T11:07:32.924942</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 469.551152 
+L 769.913437 469.551152 
+L 769.913437 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 219.96 370.221921 
+L 734.76 370.221921 
+L 734.76 128.085921 
+L 219.96 128.085921 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 219.96 139.092103 
+L 402.285 139.092103 
+L 402.285 159.707911 
+L 219.96 159.707911 
+z
+" clip-path="url(#p75eaf738fa)" style="fill: #1767a3"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 219.96 172.343407 
+L 345.4425 172.343407 
+L 345.4425 192.959216 
+L 219.96 192.959216 
+z
+" clip-path="url(#p75eaf738fa)" style="fill: #1767a3"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 219.96 205.594712 
+L 506.3175 205.594712 
+L 506.3175 226.210521 
+L 219.96 226.210521 
+z
+" clip-path="url(#p75eaf738fa)" style="fill: #1767a3"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 219.96 238.846016 
+L 561.015 238.846016 
+L 561.015 259.461825 
+L 219.96 259.461825 
+z
+" clip-path="url(#p75eaf738fa)" style="fill: #1767a3"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 219.96 272.097321 
+L 589.9725 272.097321 
+L 589.9725 292.71313 
+L 219.96 292.71313 
+z
+" clip-path="url(#p75eaf738fa)" style="fill: #1767a3"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 219.96 305.348625 
+L 364.7475 305.348625 
+L 364.7475 325.964434 
+L 219.96 325.964434 
+z
+" clip-path="url(#p75eaf738fa)" style="fill: #1767a3"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 219.96 338.59993 
+L 396.9225 338.59993 
+L 396.9225 359.215739 
+L 219.96 359.215739 
+z
+" clip-path="url(#p75eaf738fa)" style="fill: #1767a3"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 402.285 139.092103 
+L 670.41 139.092103 
+L 670.41 159.707911 
+L 402.285 159.707911 
+z
+" clip-path="url(#p75eaf738fa)" style="fill: #5bc5ef"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 345.4425 172.343407 
+L 564.2325 172.343407 
+L 564.2325 192.959216 
+L 345.4425 192.959216 
+z
+" clip-path="url(#p75eaf738fa)" style="fill: #5bc5ef"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 506.3175 205.594712 
+L 721.89 205.594712 
+L 721.89 226.210521 
+L 506.3175 226.210521 
+z
+" clip-path="url(#p75eaf738fa)" style="fill: #5bc5ef"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 561.015 238.846016 
+L 683.28 238.846016 
+L 683.28 259.461825 
+L 561.015 259.461825 
+z
+" clip-path="url(#p75eaf738fa)" style="fill: #5bc5ef"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 589.9725 272.097321 
+L 698.563125 272.097321 
+L 698.563125 292.71313 
+L 589.9725 292.71313 
+z
+" clip-path="url(#p75eaf738fa)" style="fill: #5bc5ef"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 364.7475 305.348625 
+L 682.475625 305.348625 
+L 682.475625 325.964434 
+L 364.7475 325.964434 
+z
+" clip-path="url(#p75eaf738fa)" style="fill: #5bc5ef"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 396.9225 338.59993 
+L 573.885 338.59993 
+L 573.885 359.215739 
+L 396.9225 359.215739 
+z
+" clip-path="url(#p75eaf738fa)" style="fill: #5bc5ef"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 670.41 139.092103 
+L 734.76 139.092103 
+L 734.76 159.707911 
+L 670.41 159.707911 
+z
+" clip-path="url(#p75eaf738fa)" style="fill: #d9e5ee"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 564.2325 172.343407 
+L 734.76 172.343407 
+L 734.76 192.959216 
+L 564.2325 192.959216 
+z
+" clip-path="url(#p75eaf738fa)" style="fill: #d9e5ee"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 721.89 205.594712 
+L 734.76 205.594712 
+L 734.76 226.210521 
+L 721.89 226.210521 
+z
+" clip-path="url(#p75eaf738fa)" style="fill: #d9e5ee"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 683.28 238.846016 
+L 734.76 238.846016 
+L 734.76 259.461825 
+L 683.28 259.461825 
+z
+" clip-path="url(#p75eaf738fa)" style="fill: #d9e5ee"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 698.563125 272.097321 
+L 734.76 272.097321 
+L 734.76 292.71313 
+L 698.563125 292.71313 
+z
+" clip-path="url(#p75eaf738fa)" style="fill: #d9e5ee"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 682.475625 305.348625 
+L 734.76 305.348625 
+L 734.76 325.964434 
+L 682.475625 325.964434 
+z
+" clip-path="url(#p75eaf738fa)" style="fill: #d9e5ee"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 573.885 338.59993 
+L 722.694375 338.59993 
+L 722.694375 359.215739 
+L 573.885 359.215739 
+z
+" clip-path="url(#p75eaf738fa)" style="fill: #d9e5ee"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 734.76 139.092103 
+L 734.76 139.092103 
+L 734.76 159.707911 
+L 734.76 159.707911 
+z
+" clip-path="url(#p75eaf738fa)" style="fill: #64748b"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 734.76 172.343407 
+L 734.76 172.343407 
+L 734.76 192.959216 
+L 734.76 192.959216 
+z
+" clip-path="url(#p75eaf738fa)" style="fill: #64748b"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 734.76 205.594712 
+L 734.76 205.594712 
+L 734.76 226.210521 
+L 734.76 226.210521 
+z
+" clip-path="url(#p75eaf738fa)" style="fill: #64748b"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 734.76 238.846016 
+L 734.76 238.846016 
+L 734.76 259.461825 
+L 734.76 259.461825 
+z
+" clip-path="url(#p75eaf738fa)" style="fill: #64748b"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 734.76 272.097321 
+L 734.76 272.097321 
+L 734.76 292.71313 
+L 734.76 292.71313 
+z
+" clip-path="url(#p75eaf738fa)" style="fill: #64748b"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 734.76 305.348625 
+L 734.76 305.348625 
+L 734.76 325.964434 
+L 734.76 325.964434 
+z
+" clip-path="url(#p75eaf738fa)" style="fill: #64748b"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 722.694375 338.59993 
+L 734.76 338.59993 
+L 734.76 359.215739 
+L 722.694375 359.215739 
+z
+" clip-path="url(#p75eaf738fa)" style="fill: #64748b"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #53677b" x="219.96" y="382.840046" transform="rotate(-0 219.96 382.840046)">0%</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #53677b" x="348.66" y="382.840046" transform="rotate(-0 348.66 382.840046)">25%</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #53677b" x="477.36" y="382.840046" transform="rotate(-0 477.36 382.840046)">50%</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #53677b" x="606.06" y="382.840046" transform="rotate(-0 606.06 382.840046)">75%</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #53677b" x="734.76" y="382.840046" transform="rotate(-0 734.76 382.840046)">100%</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #10243a" x="216.46" y="153.959069" transform="rotate(-0 216.46 153.959069)">Loan terms</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #10243a" x="216.46" y="187.210374" transform="rotate(-0 216.46 187.210374)">Additional costs</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #10243a" x="216.46" y="220.461679" transform="rotate(-0 216.46 220.461679)">Eligibility</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_9"/>
+     <g id="text_9">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #10243a" x="216.46" y="253.712983" transform="rotate(-0 216.46 253.712983)">Legal / regulatory</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_10"/>
+     <g id="text_10">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #10243a" x="216.46" y="286.964288" transform="rotate(-0 216.46 286.964288)">Application process</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_11"/>
+     <g id="text_11">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #10243a" x="216.46" y="320.215592" transform="rotate(-0 216.46 320.215592)">Advertising clarity</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_12"/>
+     <g id="text_12">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #10243a" x="216.46" y="353.466897" transform="rotate(-0 216.46 353.466897)">Cost comparability</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="311.1225" y="152.435319" transform="rotate(-0 311.1225 152.435319)">34</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="282.70125" y="185.686624" transform="rotate(-0 282.70125 185.686624)">39</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="363.13875" y="218.937929" transform="rotate(-0 363.13875 218.937929)">89</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="390.4875" y="252.189233" transform="rotate(-0 390.4875 252.189233)">106</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="404.96625" y="285.440538" transform="rotate(-0 404.96625 285.440538)">92</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="292.35375" y="318.691842" transform="rotate(-0 292.35375 318.691842)">36</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="308.44125" y="351.943147" transform="rotate(-0 308.44125 351.943147)">44</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #10243a" x="536.3475" y="152.435319" transform="rotate(-0 536.3475 152.435319)">50</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #10243a" x="454.8375" y="185.686624" transform="rotate(-0 454.8375 185.686624)">68</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #10243a" x="614.10375" y="218.937929" transform="rotate(-0 614.10375 218.937929)">67</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #10243a" x="622.1475" y="252.189233" transform="rotate(-0 622.1475 252.189233)">38</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #10243a" x="644.267812" y="285.440538" transform="rotate(-0 644.267812 285.440538)">27</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #10243a" x="523.611562" y="318.691842" transform="rotate(-0 523.611562 318.691842)">79</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #10243a" x="485.40375" y="351.943147" transform="rotate(-0 485.40375 351.943147)">44</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #10243a" x="702.585" y="152.435319" transform="rotate(-0 702.585 152.435319)">12</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #10243a" x="649.49625" y="185.686624" transform="rotate(-0 649.49625 185.686624)">53</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #10243a" x="709.02" y="252.189233" transform="rotate(-0 709.02 252.189233)">16</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #10243a" x="708.617812" y="318.691842" transform="rotate(-0 708.617812 318.691842)">13</text>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #10243a" x="648.289687" y="351.943147" transform="rotate(-0 648.289687 351.943147)">37</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_31">
+     <path d="M 228.96 426.940313 
+L 248.96 426.940313 
+L 248.96 419.940313 
+L 228.96 419.940313 
+z
+" style="fill: #1767a3"/>
+    </g>
+    <g id="text_32">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #10243a" x="256.96" y="426.940313" transform="rotate(-0 256.96 426.940313)">Complete</text>
+    </g>
+    <g id="patch_32">
+     <path d="M 325.155312 426.940313 
+L 345.155312 426.940313 
+L 345.155312 419.940313 
+L 325.155312 419.940313 
+z
+" style="fill: #5bc5ef"/>
+    </g>
+    <g id="text_33">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #10243a" x="353.155312" y="426.940313" transform="rotate(-0 353.155312 426.940313)">Partial</text>
+    </g>
+    <g id="patch_33">
+     <path d="M 404.57875 426.940313 
+L 424.57875 426.940313 
+L 424.57875 419.940313 
+L 404.57875 419.940313 
+z
+" style="fill: #d9e5ee"/>
+    </g>
+    <g id="text_34">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #10243a" x="432.57875" y="426.940313" transform="rotate(-0 432.57875 426.940313)">Unresolved</text>
+    </g>
+    <g id="patch_34">
+     <path d="M 508.800625 426.940313 
+L 528.800625 426.940313 
+L 528.800625 419.940313 
+L 508.800625 419.940313 
+z
+" style="fill: #64748b"/>
+    </g>
+    <g id="text_35">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #10243a" x="536.800625" y="426.940313" transform="rotate(-0 536.800625 426.940313)">Missing</text>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g clip-path="url(#p018ad6921b)">
+    <image xlink:href="data:image/png;base64,
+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" id="image5b9beb22fd" transform="scale(1 -1) translate(0 -23.76)" x="18" y="-17.689121" width="127.44" height="23.76"/>
+   </g>
+  </g>
+  <g id="line2d_13">
+   <path d="M 18 47.856321 
+L 738.72 47.856321 
+" style="fill: none; stroke: #ddeffc; stroke-width: 2; stroke-linecap: square"/>
+  </g>
+  <g id="text_36">
+   <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #10243a" x="21.96" y="74.733921" transform="rotate(-0 21.96 74.733921)">Disclosure by category</text>
+  </g>
+  <g id="text_37">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #53677b" x="21.96" y="449.429121" transform="rotate(-0 21.96 449.429121)">Valtuma | Public-source audit | 24/12/2026 | n=32 candidate brands | Applicable checks, numbers in bars</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p75eaf738fa">
+   <rect x="219.96" y="128.085921" width="514.8" height="242.136"/>
+  </clipPath>
+  <clipPath id="p018ad6921b">
+   <rect x="18" y="18" width="126.72" height="23.449121"/>
+  </clipPath>
+ </defs>
+</svg>
