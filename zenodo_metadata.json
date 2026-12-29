@@ -1,0 +1,58 @@
+{
+  "metadata": {
+    "title": "Valtuma Research 2026: South African Loan Cost Disclosure, Short-Term Loan Pricing and Credit Rejection Data",
+    "upload_type": "dataset",
+    "publication_date": "2026-12-27",
+    "description": "<p>Open data, methodology, data dictionaries, original charts and research brief for three studies published by the Valtuma Editorial Team on valtuma.co.za. Research snapshot: 24 December 2026. Published: 27 December 2026. Public dataset version 1.0.</p><p><strong>ZA-1. Personal Loan Cost Disclosure in South Africa: A 2026 Study of 32 Brands.</strong> Across 32 loan brands in Valtuma's South African catalogue, 26 (81.25%) met the complete-disclosure test for application documents and 6 (18.75%) met it for whether credit life insurance applies and what it costs, a difference of 62.5 percentage points. Across 960 applicable checks: 440 complete, 373 partial, 144 unresolved and 3 documented missing. <a href=\"https://valtuma.co.za/research/personal-loan-cost-disclosure-2026/\">https://valtuma.co.za/research/personal-loan-cost-disclosure-2026/</a></p><p><strong>ZA-2. Short-Term Loan Pricing in South Africa: What Calculators Show.</strong> Of 14 candidate short-duration loan brands, 9 met the complete test for a numerical example or calculator, 3 for the interest rate and its basis, and 2 for the applicability and cost of insurance. NCR data show new short-term credit granted rose 9.26% quarter on quarter in Q2 2026. <a href=\"https://valtuma.co.za/research/short-term-payday-loan-pricing-2026/\">https://valtuma.co.za/research/short-term-payday-loan-pricing-2026/</a></p><p><strong>ZA-3. Credit Rejections and Household Borrowing Pressure in South Africa.</strong> The NCR credit application rejection rate was 67.73% in Q2 2026, up from 66.21% in Q1 2026. SARB reported household debt at 56.5% of nominal disposable income in Q3 2026. In the catalogue audit of 32 brands, 26 met the complete test for documentation requirements and 8 for income and employment information. <a href=\"https://valtuma.co.za/research/credit-rejection-household-borrowing-pressure-2026/\">https://valtuma.co.za/research/credit-rejection-household-borrowing-pressure-2026/</a></p><p>The samples are catalogue-based frames, not probability samples of South African lenders. Results describe the samples only and are not findings of legal compliance or lender rankings. Each applicable check is coded D (complete), P (partial), U (unresolved), M (documented missing) or X (not applicable); complete rate = D / (D + P + U + M) x 100.</p><p>Disclosure: Valtuma is a commercial loan comparison platform. The research was produced by its editorial team and is not personal financial or legal advice.</p>",
+    "creators": [
+      {
+        "name": "Valtuma Editorial Team",
+        "affiliation": "Valtuma (valtuma.co.za)"
+      }
+    ],
+    "keywords": [
+      "South Africa",
+      "personal loans",
+      "short-term credit",
+      "payday loans",
+      "loan cost disclosure",
+      "credit life insurance",
+      "credit application rejection rate",
+      "household debt",
+      "National Credit Regulator",
+      "consumer credit",
+      "financial transparency",
+      "open data"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "language": "eng",
+    "version": "1.0",
+    "related_identifiers": [
+      {
+        "identifier": "https://valtuma.co.za/research/personal-loan-cost-disclosure-2026/",
+        "relation": "isSupplementTo",
+        "resource_type": "publication-report",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://valtuma.co.za/research/short-term-payday-loan-pricing-2026/",
+        "relation": "isSupplementTo",
+        "resource_type": "publication-report",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://valtuma.co.za/research/credit-rejection-household-borrowing-pressure-2026/",
+        "relation": "isSupplementTo",
+        "resource_type": "publication-report",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://creativecommons.org/licenses/by/4.0/",
+        "relation": "isLicensedBy",
+        "scheme": "url"
+      }
+    ],
+    "notes": "Canonical study pages: https://valtuma.co.za/research/personal-loan-cost-disclosure-2026/ ; https://valtuma.co.za/research/short-term-payday-loan-pricing-2026/ ; https://valtuma.co.za/research/credit-rejection-household-borrowing-pressure-2026/ . Contact: info@valtuma.co.za"
+  }
+}
