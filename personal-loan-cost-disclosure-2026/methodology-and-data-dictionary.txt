@@ -1,0 +1,225 @@
+What we reviewed
+We reviewed the information a person could find before applying for a personal or short-term loan. Each observation pairs a brand in Valtuma’s South African catalogue with a selected product or product candidate. Several brands may share an operator.
+The main analysis covers 32 brands. A narrower analysis covers 24 candidates for which we established a product and a registry match. Eight remained outside that subset because of uncertainty about the product, operator or source. These groups describe our catalogue and cannot be used to estimate market share or legal compliance.
+How to read the results
+The shared checklist contains 31 criteria. The Mexican CAT criterion is excluded for South Africa, leaving 30 applicable checks for each of 32 brands. The matrix contains 992 rows, including 32 excluded rows. The findings use 960 applicable checks.
+Code |
+Meaning |
+Checks |
+How we assigned it |
+D |
+Complete |
+440 |
+The evidence met the full test for the selected product. |
+P |
+Partial |
+373 |
+We established some of the required information. |
+U |
+Unresolved |
+144 |
+Access problems, uncertainty or conflicting evidence prevented a conclusion. |
+M |
+Documented missing |
+3 |
+The review established that a required detail was absent from the public material examined. |
+X |
+Inapplicable |
+32 |
+The criterion did not apply and was excluded from the denominator. |
+An unresolved result does not establish that a lender omitted information. A documented absence does not establish a legal violation.
+Disclosure criteria
+The following tables describe the evidence needed for a complete result. Field names match the subcriterion values in the criterion matrix (CSV).
+Loan terms
+Category code: loan_terms
+Field |
+Complete disclosure test |
+amount_and_term_bounds |
+Both bounds for amount and duration. |
+interest_rate_basis |
+Rate and period/type. |
+repayment_frequency |
+Frequency identified. |
+cat_number_basis_date |
+Excluded for South Africa. All rows for this field carry code X. |
+Additional costs
+Category code: additional_costs
+Field |
+Complete disclosure test |
+opening_fee |
+Amount/rule or explicit nonapplicability. |
+ongoing_other_fees |
+Recurring/other costs specified. |
+insurance_requirement_cost |
+Applicability and cost, or documented inapplicability. |
+tax_treatment |
+Treatment of relevant charges. |
+late_and_early_costs |
+Both conditions and applicable charges. |
+Eligibility
+Category code: eligibility
+Field |
+Complete disclosure test |
+age_residency |
+Both eligibility conditions. |
+income_employment |
+Income/employment requirements and supporting conditions. |
+bank_account |
+Requirement described. |
+documents |
+List of required documents. |
+credit_affordability_check |
+Assessment described. |
+Legal and regulatory information
+Category code: legal_regulatory
+Field |
+Complete disclosure test |
+entity_and_contact |
+Entity and contact details. |
+registration_disclosed |
+Identifier or explicit status. |
+public_contract |
+Applicable product contract/terms. |
+privacy_notice |
+Applicable privacy notice. |
+complaints_channel |
+Complaint channel identified. |
+Application process
+Category code: application_process
+Field |
+Complete disclosure test |
+channel_steps_documents |
+Channels, steps, documentation. |
+conditional_approval |
+Assessment and conditionality. |
+payout_timing |
+Timing and conditions. |
+payment_methods |
+Repayment channels. |
+Advertising clarity
+Category code: advertising_clarity
+Field |
+Complete disclosure test |
+promo_limits |
+Conditions and bounds of advertised claims. |
+individual_approval |
+Individual/conditional decision explained. |
+consistency_across_sources |
+Equivalent published terms agree. |
+new_repeat_distinction |
+First/repeat terms distinguished where relevant. |
+Cost comparability
+Category code: cost_comparability
+Field |
+Complete disclosure test |
+numeric_example_or_calculator |
+Numeric example or functioning calculator. |
+total_or_schedule |
+Full total or schedule. |
+assumptions_currency_date |
+Assumptions, currency, dates/validity. |
+included_excluded_costs |
+Included/excluded components explained. |
+Files and fields
+All six CSV files use UTF-8 and comma separators. A doubled quotation mark represents a quotation mark inside a quoted field. A blank field may be unresolved or inapplicable. Do not convert blanks to zero.
+File |
+Contents |
+Brand dataset |
+One row per candidate. Use candidate_id to join the files. |
+Criterion matrix |
+One row per candidate and criterion. market identifies the country, category groups the checks, subcriterion identifies the test, status records the result and source_ids links to evidence. |
+Aggregate metrics |
+study_id, cohort, metric and level identify each result. n_rows counts all rows and n_applicable excludes X. Counts and percentages appear alongside denominator_rule, evidence_join and note. |
+Source register |
+Each source_id identifies a record with market, brand, url, accessed_utc, http_status and final_url. The register includes unsuccessful retrieval attempts. |
+Scenario outcomes |
+All 128 planned new-customer scenarios, including inputs that could not be reconciled. |
+Calculator examples |
+Two reconciled illustrations with total, cost, effective_cost_pct and publication_rule. |
+Brand and source identifiers
+snapshot_date records the research date. brand is the catalogue name and listed_on_valtuma records catalogue membership.
+product identifies the selected product or records uncertainty. product_cohort is selected_secondary_cohort for the narrower group and scope_hold for the other eight candidates.
+registry_match_status describes a search outcome. It cannot establish legal status.
+registry_source_ids, product_source_ids, source_ids and calculator_source_ids can hold multiple IDs separated by semicolons. Match each ID to source_id in the register.
+license records the licence for the research data.
+Disclosure fields in data.csv
+Public dataset 1.0 uses disclosure matrix v10, dated 24 December 2026.
+For each field below, remove _status to find the corresponding subcriterion in matrix.csv. Match the same candidate_id and read status. D means complete, P partial, U unresolved, M documented missing in the material examined and X not applicable.
+Other fields in data.csv — snapshot_date · candidate_id · brand · listed_on_valtuma · product · registry_match_status · registry_source_ids · product_source_ids · product_cohort · license
+registry_match_status records the outcome of a registry search. It does not use the disclosure codes.
+Column | Criterion |
+amount_and_term_bounds_status | Both bounds for amount and duration. |
+interest_rate_basis_status | Rate and period/type. |
+repayment_frequency_status | Frequency identified. |
+cat_number_basis_date_status | Excluded for South Africa. All rows for this field carry code X. |
+opening_fee_status | Amount/rule or explicit nonapplicability. |
+ongoing_other_fees_status | Recurring/other costs specified. |
+insurance_requirement_cost_status | Applicability and cost, or documented inapplicability. |
+tax_treatment_status | Treatment of relevant charges. |
+late_and_early_costs_status | Both conditions and applicable charges. |
+age_residency_status | Both eligibility conditions. |
+income_employment_status | Income/employment requirements and supporting conditions. |
+bank_account_status | Requirement described. |
+documents_status | List of required documents. |
+credit_affordability_check_status | Assessment described. |
+entity_and_contact_status | Entity and contact details. |
+registration_disclosed_status | Identifier or explicit status. |
+public_contract_status | Applicable product contract/terms. |
+privacy_notice_status | Applicable privacy notice. |
+complaints_channel_status | Complaint channel identified. |
+channel_steps_documents_status | Channels, steps, documentation. |
+conditional_approval_status | Assessment and conditionality. |
+payout_timing_status | Timing and conditions. |
+payment_methods_status | Repayment channels. |
+promo_limits_status | Conditions and bounds of advertised claims. |
+individual_approval_status | Individual/conditional decision explained. |
+consistency_across_sources_status | Equivalent published terms agree. |
+new_repeat_distinction_status | First/repeat terms distinguished where relevant. |
+numeric_example_or_calculator_status | Numeric example or functioning calculator. |
+total_or_schedule_status | Full total or schedule. |
+assumptions_currency_date_status | Assumptions, currency, dates/validity. |
+included_excluded_costs_status | Included/excluded components explained. |
+Review history for Letsatsi Finance
+In working matrix v7, three tests for the long-term loan were unresolved. In v10 we recorded them as documented missing after reviewing the product pages, FAQs, website terms and sitemap entries. We found no public numerical cost example or repayment calculator, no total repayment or representative schedule and no dated assumptions for a cost example. Amounts in rand were shown. A currency alone does not establish the assumptions of a repayment example. These are three related tests of the same public material. They say nothing about information in a private quotation.
+In matrix.csv, filter for ZA-21 and status M. The ten source records are ZA-21-F10-030 through ZA-21-F10-035, ZA-21-F10-078, ZA-21-F10-079, ZA-21-F10-084 and ZA-21-F10-085.
+How we calculated disclosure rates
+For each criterion or group, N = D + P + U + M. Unresolved observations remain in N. We exclude X. Categories pool applicable checks across brands.
+Field |
+Calculation |
+D_pct |
+100 × D / N |
+DP_pct |
+100 × (D + P) / N |
+U_pct |
+100 × U / N |
+M_pct |
+100 × M / N |
+We used unrounded proportions to calculate percentage-point differences. For example, the gap between application documents and insurance was 100 × (26/32 − 6/32) = 62.5 percentage points.
+For the separate analysis restricted to the 26 brands with complete document information, eight had partial insurance information and 12 were unresolved. Together they accounted for 20/26, or 76.92%.
+The analysis reports disclosure counts and rates. We did not calculate a weighted Transparency Index, Valtuma Score or lender ranking.
+Calculator scenarios
+Each scenario_id identifies a planned input. The principal is in South African rand. The term and unit specify the duration, customer indicates the applicant type and status records the verification outcome.
+Scenario |
+Principal |
+Term |
+S1 |
+R1,000 |
+30 days |
+S2 |
+R3,000 |
+90 days |
+S3 |
+R10,000 |
+12 months |
+S4 |
+R30,000 |
+24 months |
+For two Nedbank illustrations, the displayed monthly instalment multiplied by the number of months matched the displayed total to the cent. We did not independently reconstruct the amortisation schedule.
+total is the reconciled repayment amount.
+cost is total repayment less the assumed net advance.
+effective_cost_pct is 100 × cost / net advance, rounded to two decimal places. It covers the entire term and must not be interpreted as an annual percentage rate.
+Reproduce the calculations
+Download the reproducibility package (ZIP). Unzip it into one folder, then run python3 reproduce.py from that folder with Python 3. The package includes the script, six CSV files and instructions; the script uses the standard library.
+The script reports coverage for catalogue_brand_audit and selected_secondary_cohort. It also checks the cost and percentage calculations for the two examples. The underlying evidence classifications remain editorial judgements.
+Original research data are available under CC BY 4.0. Third-party documents retain their own terms.
+Primary sources and evidence register · Return to the study
